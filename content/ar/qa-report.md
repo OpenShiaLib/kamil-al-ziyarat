@@ -5,8 +5,8 @@
 | metric | value |
 |---|---|
 | chapters | 128 |
-| blocks | 2936 |
-| source → extracted chars | 420,641 → 420,641 (0.0% lost) |
+| blocks | 2311 |
+| source → extracted chars | 420,583 → 420,612 (0.0% lost) |
 | print page markers | 337 |
 | footnote refs / bodies | 0 / 0 |
 
@@ -14,12 +14,11 @@
 
 - none
 
-## Warnings (4)
+## Warnings (3)
 
-- duplicate chapter title x5: اشاره
-- duplicate chapter title x12: زیاره أخری
-- 145 paragraph(s) shorter than 12 chars — check for fragments
-- 2 chapter(s) with <=2 blocks
+- duplicate chapter title x13: زیاره أخری
+- duplicate chapter title x2: زیاره خفیفه
+- 8 paragraph(s) shorter than 12 chars — check for fragments
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
