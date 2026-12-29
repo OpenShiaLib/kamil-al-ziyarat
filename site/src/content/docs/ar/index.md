@@ -1,10 +1,12 @@
 ---
-title: "کامل الزیارات"
+title: "كامل الزيارات"
 description: "Reference archive — publication is not endorsement."
 template: splash
+prev: false
+next: false
 hero:
-  title: "کامل الزیارات"
-  tagline: "128 فصلاً · 337 صفحة طباعية · 0 حاشية"
+  title: "كامل الزيارات"
+  tagline: "128 فصلاً · 0 صفحة طباعية · 0 حاشية"
   actions:
     - text: تنزيل EPUB
       link: https://github.com/OpenShiaLib/kamil-al-ziyarat/releases/latest/download/kamil-al-ziyarat-ar.epub
@@ -14,140 +16,150 @@ hero:
       icon: download
 ---
 
-هذا النص يُنشر مجردًا كمرجعٍ للبحث، دون أي حكمٍ على محتواه. نشرُه لا يعني التأييدَ ولا التوصيةَ ولا دعوةً إلى الاعتقاد أو العمل.
+<nav class="eshia-lang-bar" aria-label="اللغات المتاحة">
+  <p class="eshia-lang-bar-title">اللغات المتاحة</p>
+  <div class="eshia-lang-pills">
+    <span class="eshia-lang-pill is-active" dir="rtl" aria-current="page">العربية</span>
+  </div>
+</nav>
 
-- [کامل الزیارات](./001-ch-001/)
-- [المقدمه](./002-ch-002/)
-- [الباب الأول ثواب زیاره رسول الله وزیاره أمیر المؤمنین و الحسن و الحسین ص](./003-ch-003/)
-- [الباب الثانی ثواب زیاره رسول الله ص](./004-ch-004/)
-- [الباب الثالث زیاره قبر رسول الله ص والدعاء عنده](./005-ch-005/)
-- [سلام مولانا أبی الحسن موسی بن جعفرالکاظم ص علی جده رسول الله ص](./006-ch-006/)
-- [مایجب أن یدعی به](./007-ch-007/)
-- [الباب الرابع فضل الصلاه فی مسجد رسول الله ص وثواب ذلک](./008-ch-008/)
-<details>
-<summary>الفهرست الكامل (128 فصلاً)</summary>
+<div class="eshia-notice-banner">
+  <p>هذا النص يُنشر مجردًا كمرجعٍ للبحث، دون أي حكمٍ على محتواه. نشرُه لا يعني التأييدَ ولا التوصيةَ ولا دعوةً إلى الاعتقاد أو العمل. <a href="./purpose/">الهدف والقواعد</a></p>
+</div>
 
-<ul>
-      <li><a href="./009-ch-009/">الباب الخامس زیاره حمزه عم رسول الله ص وقبور الشهداء</a></li>
-      <li><a href="./010-ch-010/">الباب السادس فضل إتیان المشاهد بالمدینه وثواب ذلک</a></li>
-      <li><a href="./011-ch-011/">الباب السابع وداع قبر رسول الله ص</a></li>
-      <li><a href="./012-ch-012/">الباب الثامن فضل الصلاه فی مسجد الکوفه ومسجد سهله وثواب ذلک</a></li>
-      <li><a href="./013-ch-013/">الباب التاسع الدلاله علی قبر أمیر المؤمنین ع</a></li>
-      <li><a href="./014-ch-014/">الباب العاشر ثواب زیاره أمیر المؤمنین ع</a></li>
-      <li><a href="./015-ch-015/">الباب الحادی عشر زیاره قبر أمیر المؤمنین ع وکیف یزار والدعاء</a></li>
-      <li><a href="./016-ch-016/">الباب الثانی عشر وداع قبر أمیر المؤمنین ع</a></li>
-      <li><a href="./017-ch-017/">الباب الثالث عشر فضل الفرات وشربه والغسل فیه</a></li>
-      <li><a href="./018-ch-018/">الباب الرابع عشر حب رسول الله ص الحسن و الحسین ع والأمر بحبهما وثواب حبهما</a></li>
-      <li><a href="./019-ch-019/">الباب الخامس عشر زیاره الحسن بن علی ع وقبور الأئمه ع بالبقیع</a></li>
-      <li><a href="./020-ch-020/">الباب السادس عشر مانزل به جبرئیل ع فی الحسین بن علی ع أنه سیقتل</a></li>
-      <li><a href="./021-ch-021/">الباب السابع عشر قول جبرئیل لرسول الله ص إن الحسین تقتله أمتک من بعدک وأراه التربه التی یقتل علیها</a></li>
-      <li><a href="./022-ch-022/">الباب الثامن عشر مانزل من القرآن بقتل الحسین ع وانتقام الله عز و جل و لو بعدحین</a></li>
-      <li><a href="./023-ch-023/">الباب التاسع عشر علم الأنبیاء بقتل الحسین بن علی ع</a></li>
-      <li><a href="./024-ch-024/">الباب العشرون علم الملائکه بقتل الحسین ع</a></li>
-      <li><a href="./025-ch-025/">الباب الحادی والعشرون لعن الله تبارک و تعالی ولعن الأنبیاء قاتل الحسین بن علی ع</a></li>
-      <li><a href="./026-ch-026/">الباب الثانی والعشرون قول رسول الله ص أن الحسین ع تقتله أمته من بعده</a></li>
-      <li><a href="./027-ch-027/">الباب الثالث والعشرون قول أمیر المؤمنین ع فی قتل الحسین ع وقول الحسین له فی ذلک</a></li>
-      <li><a href="./028-ch-028/">الباب الرابع والعشرون مااستدل به علی قتل الحسین بن علی ع فی البلاد</a></li>
-      <li><a href="./029-ch-029/">الباب الخامس والعشرون ماجاء فی قاتل الحسین وقاتل یحیی بن زکریا ع</a></li>
-      <li><a href="./030-ch-030/">الباب السادس والعشرون بکاء جمیع ماخلق الله علی الحسین بن علی ع</a></li>
-      <li><a href="./031-ch-031/">الباب السابع والعشرون بکاء الملائکه علی الحسین بن علی ع</a></li>
-      <li><a href="./032-ch-032/">الباب الثامن والعشرون بکاء السماء و الأرض علی قتل الحسین ع ویحیی بن زکریا ع</a></li>
-      <li><a href="./033-ch-033/">الباب التاسع والعشرون نوح الجن علی الحسین بن علی ع</a></li>
-      <li><a href="./034-ch-034/">الباب الثلاثون دعاء الحمام ولعنها علی قاتل الحسین ع</a></li>
-      <li><a href="./035-ch-035/">الباب الحادی والثلاثون نوح البوم ومصیبتها علی الحسین ع</a></li>
-      <li><a href="./036-ch-036/">الباب الثانی والثلاثون ثواب من بکی علی الحسین بن علی ع</a></li>
-      <li><a href="./037-ch-037/">الباب الثالث والثلاثون من قال فی الحسین ع شعرا فبکی وأبکی</a></li>
-      <li><a href="./038-ch-038/">الباب الرابع والثلاثون ثواب من شرب الماء وذکر الحسین ع ولعن قاتله</a></li>
-      <li><a href="./039-ch-039/">الباب الخامس والثلاثون بکاء علی بن الحسین علی الحسین بن علی ع</a></li>
-      <li><a href="./040-ch-040/">الباب السادس والثلاثون فی أن الحسین ع قتیل العبره لایذکره مؤمن إلابکی</a></li>
-      <li><a href="./041-ch-041/">الباب السابع والثلاثون ماروی أن الحسین ع سید الشهداء</a></li>
-      <li><a href="./042-ch-042/">الباب الثامن والثلاثون زیاره الأنبیاء للحسین بن علی ع</a></li>
-      <li><a href="./043-ch-043/">الباب التاسع والثلاثون زیاره الملائکه الحسین بن علی ع</a></li>
-      <li><a href="./044-ch-044/">الباب الأربعون دعاء رسول الله ص و علی وفاطمه والأئمه لزوار الحسین ع</a></li>
-      <li><a href="./045-ch-045/">الباب الحادی والأربعون دعاء الملائکه لزوار قبر الحسین ع</a></li>
-      <li><a href="./046-ch-046/">الباب الثانی والأربعون فضل صلاه الملائکه لزوار الحسین ع</a></li>
-      <li><a href="./047-ch-047/">الباب الثالث والأربعون إن زیاره الحسین ع فرض وعهد لازم له ولجمیع الأئمهص علی کل مؤمن ومؤمنه</a></li>
-      <li><a href="./048-ch-048/">الباب الرابع والأربعون ثواب من زار الحسین ع بنفسه أوجهز إلیه غیره</a></li>
-      <li><a href="./049-ch-049/">الباب الخامس والأربعون ثواب من زار الحسین ع و علیه خوف</a></li>
-      <li><a href="./050-ch-050/">الباب السادس والأربعون ثواب ماللرجل فی نفقته إلی زیاره الحسین ع</a></li>
-      <li><a href="./051-ch-051/">الباب السابع والأربعون مایکره اتخاذه لزیاره الحسین بن علی ع</a></li>
-      <li><a href="./052-ch-052/">الباب الثامن والأربعون کیف یحب أن یکون زائر الحسین بن علی ص</a></li>
-      <li><a href="./053-ch-053/">الباب التاسع والأربعون ثواب من زار الحسین ع راکبا أوماشیا ومناجاه الله لزائره</a></li>
-      <li><a href="./054-ch-054/">الباب الخمسون کرامه الله تبارک و تعالی لزوار الحسین بن علی ص</a></li>
-      <li><a href="./055-ch-055/">الباب الحادی والخمسون إن أیام زائری الحسین ع لاتعد من أعمارهم</a></li>
-      <li><a href="./056-ch-056/">الباب الثانی والخمسون أن زائری الحسین ع یکونون فی جوار رسول الله ص و علی وفاطمه ع</a></li>
-      <li><a href="./057-ch-057/">الباب الثالث والخمسون إن زائری الحسین ع یدخلون الجنه قبل الناس</a></li>
-      <li><a href="./058-ch-058/">الباب الرابع والخمسون ثواب من زار الحسین ع عارفا بحقه</a></li>
-      <li><a href="./059-ch-059/">الباب الخامس والخمسون من زار الحسین ع حبا لرسول الله و أمیر المؤمنین وفاطمه ع</a></li>
-      <li><a href="./060-ch-060/">الباب السادس والخمسون من زار الحسین ع تشوقا إلیه</a></li>
-      <li><a href="./061-ch-061/">الباب السابع والخمسون من زار الحسین ع احتسابا</a></li>
-      <li><a href="./062-ch-062/">الباب الثامن والخمسون إن زیاره الحسین ع أفضل ما یکون من الأعمال</a></li>
-      <li><a href="./063-ch-063/">الباب التاسع والخمسون إن من زار الحسین ع کان کمن زار الله فی عرشه وکتب فی أعلی علیین</a></li>
-      <li><a href="./064-ch-064/">باب الستون إن زیاره الحسین والأئمه ع تعدل زیاره رسول الله ص</a></li>
-      <li><a href="./065-ch-065/">الباب الحادی والستون إن زیاره الحسین ع تزید فی العمر والرزق و إن ترکها تنقصهما</a></li>
-      <li><a href="./066-ch-066/">الباب الثانی والستون إن زیاره الحسین ع تحط الذنوب</a></li>
-      <li><a href="./067-ch-067/">الباب الثالث والستون إن زیاره الحسین ع تعدل عمره</a></li>
-      <li><a href="./068-ch-068/">الباب الرابع والستون إن زیاره قبر الحسین ع تعدل حجه</a></li>
-      <li><a href="./069-ch-069/">الباب الخامس والستون فی أن زیاره الحسین ع تعدل حجه وعمره</a></li>
-      <li><a href="./070-ch-070/">الباب السادس والستون إن زیاره الحسین ع تعدل حججا</a></li>
-      <li><a href="./071-ch-071/">الباب السابع والستون إن زیاره الحسین ع تعدل عتق الرقاب</a></li>
-      <li><a href="./072-ch-072/">الباب الثامن والستون إن زوار الحسین ع مشفعون</a></li>
-      <li><a href="./073-ch-073/">الباب التاسع والستون إن زیاره الحسین ع ینفس بهاالکرب وتقضی بهاالحوائج</a></li>
-      <li><a href="./074-ch-074/">الباب السبعون ثواب زیاره الحسین ع یوم عرفه</a></li>
-      <li><a href="./075-ch-075/">الباب الحادی والسبعون ثواب من زار الحسین ع یوم عاشوراء</a></li>
-      <li><a href="./076-ch-076/">الباب الثانی والسبعون ثواب زیاره الحسین ع فی النصف من شعبان</a></li>
-      <li><a href="./077-ch-077/">فصل مایجب العمل به لیله النصف من شعبان</a></li>
-      <li><a href="./078-ch-078/">الباب الثالث والسبعون ثواب من زار الحسین ع فی رجب</a></li>
-      <li><a href="./079-ch-079/">الباب الرابع والسبعون ثواب من زار الحسین ع فی غیر یوم عید و لاعرفه</a></li>
-      <li><a href="./080-ch-080/">الباب الخامس والسبعون من اغتسل فی الفرات وزار الحسین ع</a></li>
-      <li><a href="./081-ch-081/">الباب السادس والسبعون الرخصه فی ترک الغسل لزیاره الحسین ع</a></li>
-      <li><a href="./082-ch-082/">الباب السابع والسبعون إن زائری الحسین ع العارفین بحقه تشیعهم الملائکه وتستقبلهم وتعودهم إذامرضوا ویشهدونهم إذاماتوا ویستغفرون لهم إلی یوم القیامه</a></li>
-      <li><a href="./083-ch-083/">الباب الثامن والسبعون فیمن ترک زیاره الحسین ع</a></li>
-      <li><a href="./084-ch-084/">الباب التاسع والسبعون زیارات الحسین بن علی ع</a></li>
-      <li><a href="./085-ch-085/">زیاره أخری</a></li>
-      <li><a href="./086-ch-086/">زیاره أخری</a></li>
-      <li><a href="./087-ch-087/">زیاره أخری</a></li>
-      <li><a href="./088-ch-088/">زیاره أخری</a></li>
-      <li><a href="./089-ch-089/">زیاره أخری</a></li>
-      <li><a href="./090-ch-090/">زیاره أخری</a></li>
-      <li><a href="./091-ch-091/">زیاره أخری</a></li>
-      <li><a href="./092-ch-092/">زیاره أخری</a></li>
-      <li><a href="./093-ch-093/">زیاره أخری</a></li>
-      <li><a href="./094-ch-094/">زیاره أخری</a></li>
-      <li><a href="./095-ch-095/">زیاره أخری</a></li>
-      <li><a href="./096-ch-096/">زیاره أخری</a></li>
-      <li><a href="./097-ch-097/">زیاره خفیفه</a></li>
-      <li><a href="./098-ch-098/">زیاره خفیفه</a></li>
-      <li><a href="./099-ch-099/">زیاره أخری</a></li>
-      <li><a href="./100-ch-100/">الباب الثمانون کیف الصلاه</a></li>
-      <li><a href="./101-ch-101/">الباب الحادی والثمانون التقصیر فی الفریضه والرخصه فی التطوع عنده وجمیع المشاهد</a></li>
-      <li><a href="./102-ch-102/">الباب الثانی والثمانون التمام</a></li>
-      <li><a href="./103-ch-103/">الباب الثالث والثمانون إن الصلاه الفریضه عنده تعدل حجه والنافله عمره</a></li>
-      <li><a href="./104-ch-104/">الباب الرابع والثمانون وداع قبر الحسین بن علی ص</a></li>
-      <li><a href="./105-ch-105/">الباب الخامس والثمانون زیاره قبر العباس بن علی ع</a></li>
-      <li><a href="./106-ch-106/">الباب السادس والثمانون وداع قبر العباس بن علی ع</a></li>
-      <li><a href="./107-ch-107/">الباب السابع والثمانون وداع قبور الشهداء ع</a></li>
-      <li><a href="./108-ch-108/">الباب الثامن والثمانون فضل کربلاء وزیاره الحسین ع</a></li>
-      <li><a href="./109-ch-109/">الباب التاسع والثمانون فضل الحائر وحرمته</a></li>
-      <li><a href="./110-ch-110/">الباب التسعون إن الحائر من المواضع التی یحب الله أن یدعی فیها</a></li>
-      <li><a href="./111-ch-111/">الباب الحادی والتسعون مایستحب من طین قبر الحسین ع و أنه شفاء</a></li>
-      <li><a href="./112-ch-112/">الباب الثانی والتسعون إن طین قبر الحسین ع شفاء وأمان</a></li>
-      <li><a href="./113-ch-113/">الباب الثالث والتسعون من أین یؤخذ طین قبر الحسین ع وکیف یؤخذ</a></li>
-      <li><a href="./114-ch-114/">الباب الرابع والتسعون ما یقول الرجل إذاأکل من تربه قبر الحسین ع</a></li>
-      <li><a href="./115-ch-115/">الباب الخامس والتسعون إن الطین کله حرام إلاطین قبر الحسین ع فإنه شفاء</a></li>
-      <li><a href="./116-ch-116/">الباب السادس والتسعون من نأت داره وبعدت شقته کیف یزوره ص</a></li>
-      <li><a href="./117-ch-117/">الباب السابع والتسعون مایکره من الجفاء لزیاره قبر الحسین ع</a></li>
-      <li><a href="./118-ch-118/">الباب الثامن والتسعون أقل مایزار فیه الحسین ع وأکثر مایجوز تأخیر زیارته للغنی والفقیر</a></li>
-      <li><a href="./119-ch-119/">الباب التاسع والتسعون ثواب زیاره قبر أبی الحسن موسی بن جعفر و محمد بن علی الجواد ع ببغداد</a></li>
-      <li><a href="./120-ch-120/">باب المائه زیاره أبی الحسن موسی بن جعفر و أبو جعفر محمد بن علی الجواد ع</a></li>
-      <li><a href="./121-ch-121/">الباب الحادی والمائه ثواب زیاره أبی الحسن علی بن موسی الرضا ع بطوس</a></li>
-      <li><a href="./122-ch-122/">الباب الثانی والمائه زیاره قبر أبی الحسن الرضا ع</a></li>
-      <li><a href="./123-ch-123/">الباب الثالث والمائه زیاره أبی الحسن علی بن محمدالهادی و أبی محمد الحسن بن علی العسکری ع بسر من رأی</a></li>
-      <li><a href="./124-ch-124/">الباب الرابع والمائه زیاره لجمیع الأئمهص</a></li>
-      <li><a href="./125-ch-125/">الباب الخامس والمائه فضل زیاره المؤمنین وکیف یزارون</a></li>
-      <li><a href="./126-ch-126/">الباب السادس والمائه فضل زیاره فاطمه بنت موسی بن جعفرص بقم</a></li>
-      <li><a href="./127-ch-127/">الباب السابع والمائه فضل زیاره قبر عبدالعظیم بن عبد الله الحسنی بالری</a></li>
-      <li><a href="./128-ch-128/">الباب الثامن والمائه نوادر الزیارات</a></li>
-</ul>
-
-</details>
+<section class="eshia-toc-section">
+  <div class="eshia-toc-header">
+    <h2>فهرس المحتويات (128)</h2>
+    <input class="eshia-toc-filter" type="search" placeholder="ابحث في الفهرس…" aria-label="ابحث في الفهرس…" oninput="const q=this.value.trim().toLowerCase();document.querySelectorAll('.eshia-toc-grid li').forEach(li=>{li.style.display=!q||li.textContent.toLowerCase().includes(q)?'':'none';});" />
+  </div>
+  <ol class="eshia-toc-grid">
+    <li class="eshia-toc-major"><a class="eshia-toc-link" href="./001-ch-001/"><span class="eshia-toc-num">1</span><span class="eshia-toc-title">كامل الزيارات</span></a></li>
+    <li><a class="eshia-toc-link" href="./002-ch-002/"><span class="eshia-toc-num">2</span><span class="eshia-toc-title">المقدمه</span></a></li>
+    <li><a class="eshia-toc-link" href="./003-ch-003/"><span class="eshia-toc-num">3</span><span class="eshia-toc-title">الباب الأول ثواب زياره رسول الله وزياره أمير المؤمنين و الحسن و الحسين ص</span></a></li>
+    <li><a class="eshia-toc-link" href="./004-ch-004/"><span class="eshia-toc-num">4</span><span class="eshia-toc-title">الباب الثاني ثواب زياره رسول الله (ص)</span></a></li>
+    <li><a class="eshia-toc-link" href="./005-ch-005/"><span class="eshia-toc-num">5</span><span class="eshia-toc-title">الباب الثالث زياره قبر رسول الله (ص) والدعاء عنده</span></a></li>
+    <li><a class="eshia-toc-link" href="./006-ch-006/"><span class="eshia-toc-num">6</span><span class="eshia-toc-title">سلام مولانا أبي الحسن موسى بن جعفرالكاظم ص على جده رسول الله (ص)</span></a></li>
+    <li><a class="eshia-toc-link" href="./007-ch-007/"><span class="eshia-toc-num">7</span><span class="eshia-toc-title">مايجب أن يدعي به</span></a></li>
+    <li><a class="eshia-toc-link" href="./008-ch-008/"><span class="eshia-toc-num">8</span><span class="eshia-toc-title">الباب الرابع فضل الصلاه في مسجد رسول الله (ص) وثواب ذلك</span></a></li>
+    <li><a class="eshia-toc-link" href="./009-ch-009/"><span class="eshia-toc-num">9</span><span class="eshia-toc-title">الباب الخامس زياره حمزه عم رسول الله (ص) وقبور الشهداء</span></a></li>
+    <li><a class="eshia-toc-link" href="./010-ch-010/"><span class="eshia-toc-num">10</span><span class="eshia-toc-title">الباب السادس فضل إتيان المشاهد بالمدينه وثواب ذلك</span></a></li>
+    <li><a class="eshia-toc-link" href="./011-ch-011/"><span class="eshia-toc-num">11</span><span class="eshia-toc-title">الباب السابع وداع قبر رسول الله (ص)</span></a></li>
+    <li><a class="eshia-toc-link" href="./012-ch-012/"><span class="eshia-toc-num">12</span><span class="eshia-toc-title">الباب الثامن فضل الصلاه في مسجد الكوفه ومسجد سهله وثواب ذلك</span></a></li>
+    <li><a class="eshia-toc-link" href="./013-ch-013/"><span class="eshia-toc-num">13</span><span class="eshia-toc-title">الباب التاسع الدلاله على قبر أمير المؤمنين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./014-ch-014/"><span class="eshia-toc-num">14</span><span class="eshia-toc-title">الباب العاشر ثواب زياره أمير المؤمنين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./015-ch-015/"><span class="eshia-toc-num">15</span><span class="eshia-toc-title">الباب الحادي عشر زياره قبر أمير المؤمنين (ع) وكيف يزار والدعاء</span></a></li>
+    <li><a class="eshia-toc-link" href="./016-ch-016/"><span class="eshia-toc-num">16</span><span class="eshia-toc-title">الباب الثاني عشر وداع قبر أمير المؤمنين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./017-ch-017/"><span class="eshia-toc-num">17</span><span class="eshia-toc-title">الباب الثالث عشر فضل الفرات وشربه والغسل فيه</span></a></li>
+    <li><a class="eshia-toc-link" href="./018-ch-018/"><span class="eshia-toc-num">18</span><span class="eshia-toc-title">الباب الرابع عشر حب رسول الله (ص) الحسن و الحسين (ع) والأمر بحبهما وثواب حبهما</span></a></li>
+    <li><a class="eshia-toc-link" href="./019-ch-019/"><span class="eshia-toc-num">19</span><span class="eshia-toc-title">الباب الخامس عشر زياره الحسن بن علي (ع) وقبور الأئمه (ع) بالبقيع</span></a></li>
+    <li><a class="eshia-toc-link" href="./020-ch-020/"><span class="eshia-toc-num">20</span><span class="eshia-toc-title">الباب السادس عشر مانزل به جبرئيل (ع) في الحسين بن علي (ع) أنه سيقتل</span></a></li>
+    <li><a class="eshia-toc-link" href="./021-ch-021/"><span class="eshia-toc-num">21</span><span class="eshia-toc-title">الباب السابع عشر قول جبرئيل لرسول الله (ص) إن الحسين تقتله أمتك من بعدك وأراه التربه التي يقتل عليها</span></a></li>
+    <li><a class="eshia-toc-link" href="./022-ch-022/"><span class="eshia-toc-num">22</span><span class="eshia-toc-title">الباب الثامن عشر مانزل من القرآن بقتل الحسين (ع) وانتقام الله عز و جل و لو بعدحين</span></a></li>
+    <li><a class="eshia-toc-link" href="./023-ch-023/"><span class="eshia-toc-num">23</span><span class="eshia-toc-title">الباب التاسع عشر علم الأنبياء بقتل الحسين بن علي (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./024-ch-024/"><span class="eshia-toc-num">24</span><span class="eshia-toc-title">الباب العشرون علم الملائكه بقتل الحسين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./025-ch-025/"><span class="eshia-toc-num">25</span><span class="eshia-toc-title">الباب الحادي والعشرون لعن الله تبارك و تعالى ولعن الأنبياء قاتل الحسين بن علي (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./026-ch-026/"><span class="eshia-toc-num">26</span><span class="eshia-toc-title">الباب الثاني والعشرون قول رسول الله (ص) أن الحسين (ع) تقتله أمته من بعده</span></a></li>
+    <li><a class="eshia-toc-link" href="./027-ch-027/"><span class="eshia-toc-num">27</span><span class="eshia-toc-title">الباب الثالث والعشرون قول أمير المؤمنين (ع) في قتل الحسين (ع) وقول الحسين له في ذلك</span></a></li>
+    <li><a class="eshia-toc-link" href="./028-ch-028/"><span class="eshia-toc-num">28</span><span class="eshia-toc-title">الباب الرابع والعشرون مااستدل به على قتل الحسين بن علي (ع) في البلاد</span></a></li>
+    <li><a class="eshia-toc-link" href="./029-ch-029/"><span class="eshia-toc-num">29</span><span class="eshia-toc-title">الباب الخامس والعشرون ماجاء في قاتل الحسين وقاتل يحيى بن زكريا (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./030-ch-030/"><span class="eshia-toc-num">30</span><span class="eshia-toc-title">الباب السادس والعشرون بكاء جميع ماخلق الله على الحسين بن علي (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./031-ch-031/"><span class="eshia-toc-num">31</span><span class="eshia-toc-title">الباب السابع والعشرون بكاء الملائكه على الحسين بن علي (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./032-ch-032/"><span class="eshia-toc-num">32</span><span class="eshia-toc-title">الباب الثامن والعشرون بكاء السماء و الأرض على قتل الحسين (ع) ويحيى بن زكريا (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./033-ch-033/"><span class="eshia-toc-num">33</span><span class="eshia-toc-title">الباب التاسع والعشرون نوح الجن على الحسين بن علي (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./034-ch-034/"><span class="eshia-toc-num">34</span><span class="eshia-toc-title">الباب الثلاثون دعاء الحمام ولعنها على قاتل الحسين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./035-ch-035/"><span class="eshia-toc-num">35</span><span class="eshia-toc-title">الباب الحادي والثلاثون نوح البوم ومصيبتها على الحسين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./036-ch-036/"><span class="eshia-toc-num">36</span><span class="eshia-toc-title">الباب الثاني والثلاثون ثواب من بكي على الحسين بن علي (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./037-ch-037/"><span class="eshia-toc-num">37</span><span class="eshia-toc-title">الباب الثالث والثلاثون من قال في الحسين (ع) شعرا فبكي وأبكي</span></a></li>
+    <li><a class="eshia-toc-link" href="./038-ch-038/"><span class="eshia-toc-num">38</span><span class="eshia-toc-title">الباب الرابع والثلاثون ثواب من شرب الماء وذكر الحسين (ع) ولعن قاتله</span></a></li>
+    <li><a class="eshia-toc-link" href="./039-ch-039/"><span class="eshia-toc-num">39</span><span class="eshia-toc-title">الباب الخامس والثلاثون بكاء علي بن الحسين على الحسين بن علي (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./040-ch-040/"><span class="eshia-toc-num">40</span><span class="eshia-toc-title">الباب السادس والثلاثون في أن الحسين (ع) قتيل العبره لايذكره مؤمن إلابكي</span></a></li>
+    <li><a class="eshia-toc-link" href="./041-ch-041/"><span class="eshia-toc-num">41</span><span class="eshia-toc-title">الباب السابع والثلاثون ماروي أن الحسين (ع) سيد الشهداء</span></a></li>
+    <li><a class="eshia-toc-link" href="./042-ch-042/"><span class="eshia-toc-num">42</span><span class="eshia-toc-title">الباب الثامن والثلاثون زياره الأنبياء للحسين بن علي (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./043-ch-043/"><span class="eshia-toc-num">43</span><span class="eshia-toc-title">الباب التاسع والثلاثون زياره الملائكه الحسين بن علي (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./044-ch-044/"><span class="eshia-toc-num">44</span><span class="eshia-toc-title">الباب الأربعون دعاء رسول الله (ص) و على وفاطمه والأئمه لزوار الحسين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./045-ch-045/"><span class="eshia-toc-num">45</span><span class="eshia-toc-title">الباب الحادي والأربعون دعاء الملائكه لزوار قبر الحسين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./046-ch-046/"><span class="eshia-toc-num">46</span><span class="eshia-toc-title">الباب الثاني والأربعون فضل صلاه الملائكه لزوار الحسين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./047-ch-047/"><span class="eshia-toc-num">47</span><span class="eshia-toc-title">الباب الثالث والأربعون إن زياره الحسين (ع) فرض وعهد لازم له ولجميع الأئمهص على كل مؤمن ومؤمنه</span></a></li>
+    <li><a class="eshia-toc-link" href="./048-ch-048/"><span class="eshia-toc-num">48</span><span class="eshia-toc-title">الباب الرابع والأربعون ثواب من زار الحسين (ع) بنفسه أوجهز إليه غيره</span></a></li>
+    <li><a class="eshia-toc-link" href="./049-ch-049/"><span class="eshia-toc-num">49</span><span class="eshia-toc-title">الباب الخامس والأربعون ثواب من زار الحسين (ع) و عليه خوف</span></a></li>
+    <li><a class="eshia-toc-link" href="./050-ch-050/"><span class="eshia-toc-num">50</span><span class="eshia-toc-title">الباب السادس والأربعون ثواب ماللرجل في نفقته إلى زياره الحسين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./051-ch-051/"><span class="eshia-toc-num">51</span><span class="eshia-toc-title">الباب السابع والأربعون مايكره اتخاذه لزياره الحسين بن علي (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./052-ch-052/"><span class="eshia-toc-num">52</span><span class="eshia-toc-title">الباب الثامن والأربعون كيف يحب أن يكون زائر الحسين بن على ص</span></a></li>
+    <li><a class="eshia-toc-link" href="./053-ch-053/"><span class="eshia-toc-num">53</span><span class="eshia-toc-title">الباب التاسع والأربعون ثواب من زار الحسين (ع) راكبا أوماشيا ومناجاه الله لزائره</span></a></li>
+    <li><a class="eshia-toc-link" href="./054-ch-054/"><span class="eshia-toc-num">54</span><span class="eshia-toc-title">الباب الخمسون كرامه الله تبارك و تعالى لزوار الحسين بن على ص</span></a></li>
+    <li><a class="eshia-toc-link" href="./055-ch-055/"><span class="eshia-toc-num">55</span><span class="eshia-toc-title">الباب الحادي والخمسون إن أيام زائري الحسين (ع) لاتعد من أعمارهم</span></a></li>
+    <li><a class="eshia-toc-link" href="./056-ch-056/"><span class="eshia-toc-num">56</span><span class="eshia-toc-title">الباب الثاني والخمسون أن زائري الحسين (ع) يكونون في جوار رسول الله (ص) و على وفاطمه (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./057-ch-057/"><span class="eshia-toc-num">57</span><span class="eshia-toc-title">الباب الثالث والخمسون إن زائري الحسين (ع) يدخلون الجنه قبل الناس</span></a></li>
+    <li><a class="eshia-toc-link" href="./058-ch-058/"><span class="eshia-toc-num">58</span><span class="eshia-toc-title">الباب الرابع والخمسون ثواب من زار الحسين (ع) عارفا بحقه</span></a></li>
+    <li><a class="eshia-toc-link" href="./059-ch-059/"><span class="eshia-toc-num">59</span><span class="eshia-toc-title">الباب الخامس والخمسون من زار الحسين (ع) حبا لرسول الله و أمير المؤمنين وفاطمه (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./060-ch-060/"><span class="eshia-toc-num">60</span><span class="eshia-toc-title">الباب السادس والخمسون من زار الحسين (ع) تشوقا إليه</span></a></li>
+    <li><a class="eshia-toc-link" href="./061-ch-061/"><span class="eshia-toc-num">61</span><span class="eshia-toc-title">الباب السابع والخمسون من زار الحسين (ع) احتسابا</span></a></li>
+    <li><a class="eshia-toc-link" href="./062-ch-062/"><span class="eshia-toc-num">62</span><span class="eshia-toc-title">الباب الثامن والخمسون إن زياره الحسين (ع) أفضل ما يكون من الأعمال</span></a></li>
+    <li><a class="eshia-toc-link" href="./063-ch-063/"><span class="eshia-toc-num">63</span><span class="eshia-toc-title">الباب التاسع والخمسون إن من زار الحسين (ع) كان كمن زار الله في عرشه وكتب في أعلى عليين</span></a></li>
+    <li><a class="eshia-toc-link" href="./064-ch-064/"><span class="eshia-toc-num">64</span><span class="eshia-toc-title">باب الستون إن زياره الحسين والأئمه (ع) تعدل زياره رسول الله (ص)</span></a></li>
+    <li><a class="eshia-toc-link" href="./065-ch-065/"><span class="eshia-toc-num">65</span><span class="eshia-toc-title">الباب الحادي والستون إن زياره الحسين (ع) تزيد في العمر والرزق و إن تركها تنقصهما</span></a></li>
+    <li><a class="eshia-toc-link" href="./066-ch-066/"><span class="eshia-toc-num">66</span><span class="eshia-toc-title">الباب الثاني والستون إن زياره الحسين (ع) تحط الذنوب</span></a></li>
+    <li><a class="eshia-toc-link" href="./067-ch-067/"><span class="eshia-toc-num">67</span><span class="eshia-toc-title">الباب الثالث والستون إن زياره الحسين (ع) تعدل عمره</span></a></li>
+    <li><a class="eshia-toc-link" href="./068-ch-068/"><span class="eshia-toc-num">68</span><span class="eshia-toc-title">الباب الرابع والستون إن زياره قبر الحسين (ع) تعدل حجه</span></a></li>
+    <li><a class="eshia-toc-link" href="./069-ch-069/"><span class="eshia-toc-num">69</span><span class="eshia-toc-title">الباب الخامس والستون في أن زياره الحسين (ع) تعدل حجه وعمره</span></a></li>
+    <li><a class="eshia-toc-link" href="./070-ch-070/"><span class="eshia-toc-num">70</span><span class="eshia-toc-title">الباب السادس والستون إن زياره الحسين (ع) تعدل حججا</span></a></li>
+    <li><a class="eshia-toc-link" href="./071-ch-071/"><span class="eshia-toc-num">71</span><span class="eshia-toc-title">الباب السابع والستون إن زياره الحسين (ع) تعدل عتق الرقاب</span></a></li>
+    <li><a class="eshia-toc-link" href="./072-ch-072/"><span class="eshia-toc-num">72</span><span class="eshia-toc-title">الباب الثامن والستون إن زوار الحسين (ع) مشفعون</span></a></li>
+    <li><a class="eshia-toc-link" href="./073-ch-073/"><span class="eshia-toc-num">73</span><span class="eshia-toc-title">الباب التاسع والستون إن زياره الحسين (ع) ينفس بهاالكرب وتقضي بهاالحوائج</span></a></li>
+    <li><a class="eshia-toc-link" href="./074-ch-074/"><span class="eshia-toc-num">74</span><span class="eshia-toc-title">الباب السبعون ثواب زياره الحسين (ع) يوم عرفه</span></a></li>
+    <li><a class="eshia-toc-link" href="./075-ch-075/"><span class="eshia-toc-num">75</span><span class="eshia-toc-title">الباب الحادي والسبعون ثواب من زار الحسين (ع) يوم عاشوراء</span></a></li>
+    <li><a class="eshia-toc-link" href="./076-ch-076/"><span class="eshia-toc-num">76</span><span class="eshia-toc-title">الباب الثاني والسبعون ثواب زياره الحسين (ع) في النصف من شعبان</span></a></li>
+    <li><a class="eshia-toc-link" href="./077-ch-077/"><span class="eshia-toc-num">77</span><span class="eshia-toc-title">فصل مايجب العمل به ليله النصف من شعبان</span></a></li>
+    <li><a class="eshia-toc-link" href="./078-ch-078/"><span class="eshia-toc-num">78</span><span class="eshia-toc-title">الباب الثالث والسبعون ثواب من زار الحسين (ع) في رجب</span></a></li>
+    <li><a class="eshia-toc-link" href="./079-ch-079/"><span class="eshia-toc-num">79</span><span class="eshia-toc-title">الباب الرابع والسبعون ثواب من زار الحسين (ع) في غير يوم عيد و لاعرفه</span></a></li>
+    <li><a class="eshia-toc-link" href="./080-ch-080/"><span class="eshia-toc-num">80</span><span class="eshia-toc-title">الباب الخامس والسبعون من اغتسل في الفرات وزار الحسين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./081-ch-081/"><span class="eshia-toc-num">81</span><span class="eshia-toc-title">الباب السادس والسبعون الرخصه في ترك الغسل لزياره الحسين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./082-ch-082/"><span class="eshia-toc-num">82</span><span class="eshia-toc-title">الباب السابع والسبعون إن زائري الحسين (ع) العارفين بحقه تشيعهم الملائكه وتستقبلهم وتعودهم إذامرضوا ويشهدونهم إذاماتوا ويستغفرون لهم إلى يوم القيامه</span></a></li>
+    <li><a class="eshia-toc-link" href="./083-ch-083/"><span class="eshia-toc-num">83</span><span class="eshia-toc-title">الباب الثامن والسبعون فيمن ترك زياره الحسين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./084-ch-084/"><span class="eshia-toc-num">84</span><span class="eshia-toc-title">الباب التاسع والسبعون زيارات الحسين بن علي (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./085-ch-085/"><span class="eshia-toc-num">85</span><span class="eshia-toc-title">زياره أخرى</span></a></li>
+    <li><a class="eshia-toc-link" href="./086-ch-086/"><span class="eshia-toc-num">86</span><span class="eshia-toc-title">زياره أخرى</span></a></li>
+    <li><a class="eshia-toc-link" href="./087-ch-087/"><span class="eshia-toc-num">87</span><span class="eshia-toc-title">زياره أخرى</span></a></li>
+    <li><a class="eshia-toc-link" href="./088-ch-088/"><span class="eshia-toc-num">88</span><span class="eshia-toc-title">زياره أخرى</span></a></li>
+    <li><a class="eshia-toc-link" href="./089-ch-089/"><span class="eshia-toc-num">89</span><span class="eshia-toc-title">زياره أخرى</span></a></li>
+    <li><a class="eshia-toc-link" href="./090-ch-090/"><span class="eshia-toc-num">90</span><span class="eshia-toc-title">زياره أخرى</span></a></li>
+    <li><a class="eshia-toc-link" href="./091-ch-091/"><span class="eshia-toc-num">91</span><span class="eshia-toc-title">زياره أخرى</span></a></li>
+    <li><a class="eshia-toc-link" href="./092-ch-092/"><span class="eshia-toc-num">92</span><span class="eshia-toc-title">زياره أخرى</span></a></li>
+    <li><a class="eshia-toc-link" href="./093-ch-093/"><span class="eshia-toc-num">93</span><span class="eshia-toc-title">زياره أخرى</span></a></li>
+    <li><a class="eshia-toc-link" href="./094-ch-094/"><span class="eshia-toc-num">94</span><span class="eshia-toc-title">زياره أخرى</span></a></li>
+    <li><a class="eshia-toc-link" href="./095-ch-095/"><span class="eshia-toc-num">95</span><span class="eshia-toc-title">زياره أخرى</span></a></li>
+    <li><a class="eshia-toc-link" href="./096-ch-096/"><span class="eshia-toc-num">96</span><span class="eshia-toc-title">زياره أخرى</span></a></li>
+    <li><a class="eshia-toc-link" href="./097-ch-097/"><span class="eshia-toc-num">97</span><span class="eshia-toc-title">زياره خفيفه</span></a></li>
+    <li><a class="eshia-toc-link" href="./098-ch-098/"><span class="eshia-toc-num">98</span><span class="eshia-toc-title">زياره خفيفه</span></a></li>
+    <li><a class="eshia-toc-link" href="./099-ch-099/"><span class="eshia-toc-num">99</span><span class="eshia-toc-title">زياره أخرى</span></a></li>
+    <li><a class="eshia-toc-link" href="./100-ch-100/"><span class="eshia-toc-num">100</span><span class="eshia-toc-title">الباب الثمانون كيف الصلاه</span></a></li>
+    <li><a class="eshia-toc-link" href="./101-ch-101/"><span class="eshia-toc-num">101</span><span class="eshia-toc-title">الباب الحادي والثمانون التقصير في الفريضه والرخصه في التطوع عنده وجميع المشاهد</span></a></li>
+    <li><a class="eshia-toc-link" href="./102-ch-102/"><span class="eshia-toc-num">102</span><span class="eshia-toc-title">الباب الثاني والثمانون التمام</span></a></li>
+    <li><a class="eshia-toc-link" href="./103-ch-103/"><span class="eshia-toc-num">103</span><span class="eshia-toc-title">الباب الثالث والثمانون إن الصلاه الفريضه عنده تعدل حجه والنافله عمره</span></a></li>
+    <li><a class="eshia-toc-link" href="./104-ch-104/"><span class="eshia-toc-num">104</span><span class="eshia-toc-title">الباب الرابع والثمانون وداع قبر الحسين بن على ص</span></a></li>
+    <li><a class="eshia-toc-link" href="./105-ch-105/"><span class="eshia-toc-num">105</span><span class="eshia-toc-title">الباب الخامس والثمانون زياره قبر العباس بن علي (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./106-ch-106/"><span class="eshia-toc-num">106</span><span class="eshia-toc-title">الباب السادس والثمانون وداع قبر العباس بن علي (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./107-ch-107/"><span class="eshia-toc-num">107</span><span class="eshia-toc-title">الباب السابع والثمانون وداع قبور الشهداء (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./108-ch-108/"><span class="eshia-toc-num">108</span><span class="eshia-toc-title">الباب الثامن والثمانون فضل كربلاء وزياره الحسين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./109-ch-109/"><span class="eshia-toc-num">109</span><span class="eshia-toc-title">الباب التاسع والثمانون فضل الحائر وحرمته</span></a></li>
+    <li><a class="eshia-toc-link" href="./110-ch-110/"><span class="eshia-toc-num">110</span><span class="eshia-toc-title">الباب التسعون إن الحائر من المواضع التي يحب الله أن يدعي فيها</span></a></li>
+    <li><a class="eshia-toc-link" href="./111-ch-111/"><span class="eshia-toc-num">111</span><span class="eshia-toc-title">الباب الحادي والتسعون مايستحب من طين قبر الحسين (ع) و أنه شفاء</span></a></li>
+    <li><a class="eshia-toc-link" href="./112-ch-112/"><span class="eshia-toc-num">112</span><span class="eshia-toc-title">الباب الثاني والتسعون إن طين قبر الحسين (ع) شفاء وأمان</span></a></li>
+    <li><a class="eshia-toc-link" href="./113-ch-113/"><span class="eshia-toc-num">113</span><span class="eshia-toc-title">الباب الثالث والتسعون من أين يؤخذ طين قبر الحسين (ع) وكيف يؤخذ</span></a></li>
+    <li><a class="eshia-toc-link" href="./114-ch-114/"><span class="eshia-toc-num">114</span><span class="eshia-toc-title">الباب الرابع والتسعون ما يقول الرجل إذاأكل من تربه قبر الحسين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./115-ch-115/"><span class="eshia-toc-num">115</span><span class="eshia-toc-title">الباب الخامس والتسعون إن الطين كله حرام إلاطين قبر الحسين (ع) فإنه شفاء</span></a></li>
+    <li><a class="eshia-toc-link" href="./116-ch-116/"><span class="eshia-toc-num">116</span><span class="eshia-toc-title">الباب السادس والتسعون من نأت داره وبعدت شقته كيف يزوره ص</span></a></li>
+    <li><a class="eshia-toc-link" href="./117-ch-117/"><span class="eshia-toc-num">117</span><span class="eshia-toc-title">الباب السابع والتسعون مايكره من الجفاء لزياره قبر الحسين (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./118-ch-118/"><span class="eshia-toc-num">118</span><span class="eshia-toc-title">الباب الثامن والتسعون أقل مايزار فيه الحسين (ع) وأكثر مايجوز تأخير زيارته للغني والفقير</span></a></li>
+    <li><a class="eshia-toc-link" href="./119-ch-119/"><span class="eshia-toc-num">119</span><span class="eshia-toc-title">الباب التاسع والتسعون ثواب زياره قبر أبي الحسن موسى بن جعفر و محمد بن على الجواد (ع) ببغداد</span></a></li>
+    <li><a class="eshia-toc-link" href="./120-ch-120/"><span class="eshia-toc-num">120</span><span class="eshia-toc-title">باب المائه زياره أبي الحسن موسى بن جعفر و أبو جعفر محمد بن على الجواد (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./121-ch-121/"><span class="eshia-toc-num">121</span><span class="eshia-toc-title">الباب الحادي والمائه ثواب زياره أبي الحسن علي بن موسى الرضا (ع) بطوس</span></a></li>
+    <li><a class="eshia-toc-link" href="./122-ch-122/"><span class="eshia-toc-num">122</span><span class="eshia-toc-title">الباب الثاني والمائه زياره قبر أبي الحسن الرضا (ع)</span></a></li>
+    <li><a class="eshia-toc-link" href="./123-ch-123/"><span class="eshia-toc-num">123</span><span class="eshia-toc-title">الباب الثالث والمائه زياره أبي الحسن علي بن محمدالهادي و أبي محمد الحسن بن على العسكري (ع) بسر من رأى</span></a></li>
+    <li><a class="eshia-toc-link" href="./124-ch-124/"><span class="eshia-toc-num">124</span><span class="eshia-toc-title">الباب الرابع والمائه زياره لجميع الأئمهص</span></a></li>
+    <li><a class="eshia-toc-link" href="./125-ch-125/"><span class="eshia-toc-num">125</span><span class="eshia-toc-title">الباب الخامس والمائه فضل زياره المؤمنين وكيف يزارون</span></a></li>
+    <li><a class="eshia-toc-link" href="./126-ch-126/"><span class="eshia-toc-num">126</span><span class="eshia-toc-title">الباب السادس والمائه فضل زياره فاطمه بنت موسى بن جعفرص بقم</span></a></li>
+    <li><a class="eshia-toc-link" href="./127-ch-127/"><span class="eshia-toc-num">127</span><span class="eshia-toc-title">الباب السابع والمائه فضل زياره قبر عبدالعظيم بن عبد الله الحسنى بالري</span></a></li>
+    <li><a class="eshia-toc-link" href="./128-ch-128/"><span class="eshia-toc-num">128</span><span class="eshia-toc-title">الباب الثامن والمائه نوادر الزيارات</span></a></li>
+  </ol>
+</section>
